@@ -13,9 +13,15 @@ require "open_uri_redirections"
 
 # open-uri に渡すオプションを生成（必要に応じて extensions/*.rb でオーバーライドする）
 def make_open_uri_options(add)
-  ua = Inventory.load("local_setting")["user-agent"] || "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-  add.merge(ssl_verify_mode: OpenSSL::SSL::VERIFY_NONE)
-  add.merge("User-Agent" => ua)
+  ua = Inventory.load("local_setting")["user-agent"] || "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0"
+  #ua = Inventory.load("local_setting")["user-agent"] || "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  add.merge!(ssl_verify_mode: OpenSSL::SSL::VERIFY_NONE)
+  add.merge!("User-Agent" => ua)
+  #add.merge("User-Agent" => ua)
+  add.merge!("Accept" => "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8")
+  add.merge!("Accept-Language" => "ja,en-US;q=0.9,en;q=0.8")
+  add.merge!("Accept-Charset" => "utf-8")
+  add.merge!("Connection" => "keep-alive")
 end
 
 #
