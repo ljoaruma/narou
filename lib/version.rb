@@ -5,5 +5,5 @@
 #
 
 module Narou
-  VERSION = "3.9.1p7"
+  VERSION = "3.9.1p8"
 end

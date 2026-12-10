@@ -33,6 +33,10 @@ Gem::Specification.new do |gem|
   install_message = <<-EOS
 #{"*" * 60}
 
+3.9.1-ljoaruma-p8 : 2026-12-10
+-----------------
+#### 修正内容
+
 3.9.1-ljoaruma-p7 : 2026-07-29
 -----------------
 #### 修正内容
