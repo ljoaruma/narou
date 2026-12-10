@@ -692,7 +692,7 @@ class NovelConverter
   end
 
   def subtitles_segment_by_range(subtitles, segment_ranges, slice_size)
-    NovelConverter.subtitles_segment_by_range(subtitles, segment_ranges, slice_sizem, @novel_title)
+    NovelConverter.subtitles_segment_by_range(subtitles, segment_ranges, slice_size, @novel_title)
   end
 
   #
